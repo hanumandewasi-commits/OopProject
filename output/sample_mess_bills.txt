@@ -1,0 +1,24 @@
+========================================
+      HOSTEL MONTHLY MESS BILLS         
+   Daily Mess Rate: Rs. 150.00/day
+========================================
+
+----------------------------------------
+Student Name : hanuman (Roll No: 113)
+Room Number  : 101
+Days Present : 31 days @ Rs. 150.00/day
+Base Mess Fee: Rs. 4650.00
+Extra Items  : Rs. 3000.00
+TOTAL BILL   : Rs. 7650.00
+----------------------------------------
+----------------------------------------
+Student Name : bhuvan (Roll No: 112)
+Room Number  : 301
+Days Present : 31 days @ Rs. 150.00/day
+Base Mess Fee: Rs. 4650.00
+Extra Items  : Rs. 3000.00
+TOTAL BILL   : Rs. 7650.00
+----------------------------------------
+
+Total Active Students Billed : 2
+Grand Total Mess Collection  : Rs. 15300.00

@@ -1,0 +1,10 @@
+==============================================
+         HOSTEL ROOM ALLOTMENT REPORT         
+==============================================
+Room 101 | Type: Single | Occupied: 1/1 | Occupants: hanuman
+Room 102 | Type: Single | Occupied: 0/1 | Occupants: Vacant
+Room 201 | Type: Double | Occupied: 0/2 | Occupants: Vacant
+Room 202 | Type: Double | Occupied: 0/2 | Occupants: Vacant
+Room 301 | Type: Triple | Occupied: 1/3 | Occupants: bhuvan
+Room 302 | Type: Triple | Occupied: 0/3 | Occupants: Vacant
+==============================================
