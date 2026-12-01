@@ -4,19 +4,13 @@
 #include <string>
 
 using namespace std;
-
-// ============================================================
-// CLASS 1: Student
-// Stores basic student details and monthly mess usage.
-// ============================================================
 class Student {
 private:
     int rollNo;
     string name;
-    int roomNumber;       // -1 means no room allotted / vacated
-    int daysPresent;      // Number of days student ate in mess
-    double extraCharges;  // Cost of extra items (snacks, cold drinks, etc.)
-
+    int roomNumber;      
+    int daysPresent;      
+    double extraCharges;  
 public:
     // Default Constructor
     Student() {
@@ -47,20 +41,13 @@ public:
     void setRoomNumber(int rm) { roomNumber = rm; }
 };
 
-// ============================================================
-// CLASS 2: Room (Resource-Owning Class)
-// Dynamically allocates an array of occupant names using 'new'
-// based on room type: Single (1), Double (2), Triple (3).
-// Implements Copy Constructor, Copy Assignment Operator, and
-// Destructor to ensure safe DEEP COPY (no shallow-copy bugs).
-// ============================================================
 class Room {
 private:
     int roomNumber;
-    string roomType;      // "Single", "Double", or "Triple"
-    int capacity;         // 1, 2, or 3
-    int currentCount;     // How many students currently live here
-    string* occupants;    // Pointer to dynamically allocated array of names
+    string roomType;      
+    int capacity;         
+    int currentCount;     
+    string* occupants;    
 
 public:
     // Default Constructor (needed for Array of Room objects)
@@ -218,11 +205,7 @@ public:
     }
 };
 
-// ============================================================
-// CLASS 3: MessBill
-// Computes and formats the monthly mess bill for a student.
-// Formula: Total = (Days Present * Daily Rate) + Extra Charges
-// ============================================================
+
 class MessBill {
 private:
     int rollNo;
@@ -288,12 +271,6 @@ public:
     }
 };
 
-// ============================================================
-// CLASS 4: Hostel
-// Manages the array of Room objects and array of Student objects,
-// plus allotment, vacating, transfer, deep-copy demo, mess bills,
-// and file saving.
-// ============================================================
 class Hostel {
 private:
     static const int MAX_ROOMS = 6;
@@ -596,9 +573,6 @@ public:
     }
 };
 
-// ============================================================
-// MAIN FUNCTION (Menu-Driven Console App)
-// ============================================================
 int main() {
     Hostel hostel;
     int choice;
