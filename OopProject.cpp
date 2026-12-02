@@ -151,6 +151,7 @@ public:
             return false;
         }
 
+
         occupants[currentCount] = studentName;
         currentCount++;
 

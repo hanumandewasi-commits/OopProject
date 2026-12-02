@@ -142,7 +142,6 @@ Hostel-Management-System/
 ## ⚙️ Installation & Execution
 
 ### Prerequisites
-
 - C++ Compiler (GCC / MinGW)
 - Visual Studio Code or any C++ IDE
 - Basic knowledge of C++ programming
@@ -156,13 +155,13 @@ git clone YOUR_REPOSITORY_URL
 ### Step 2: Navigate to the Project Folder
 
 ```bash
-cd Hostel-Management-System
+cd "OOP Project"
 ```
 
 ### Step 3: Compile the Program
 
 ```bash
-g++ main.cpp -o hostel
+g++ OopProject.cpp -o OopProject.exe
 ```
 
 ### Step 4: Run the Application
@@ -170,14 +169,22 @@ g++ main.cpp -o hostel
 **Windows:**
 
 ```bash
-hostel.exe
+.\OopProject.exe
 ```
 
 **Linux / macOS:**
 
 ```bash
-./hostel
+g++ OopProject.cpp -o OopProject
+./OopProject
 ```
+
+### Alternative: Compile and Run in One Command (Windows)
+
+```bash
+g++ OopProject.cpp -o OopProject.exe && .\OopProject.exe
+```
+
 
 ---
 
