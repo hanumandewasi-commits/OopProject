@@ -15,7 +15,6 @@ It allows hostel administrators to:
 - Allot rooms to students.
 - Vacate rooms when students leave.
 - Transfer students between rooms.
-- Demonstrate deep copy using dynamic memory allocation.
 - Generate monthly mess bills.
 - Save room allotment reports to text files.
 
@@ -55,14 +54,8 @@ Base Mess Charge = Days Present × Daily Rate
 Total Bill = Base Mess Charge + Extra Charges
 ```
 
-### 4. Deep Copy Demonstration
-- Implement a custom copy constructor.
-- Demonstrate independent memory allocation.
-- Implement a copy assignment operator.
-- Prevent shallow copying and memory-related issues.
-- Demonstrate safe memory management using a destructor.
 
-### 5. File Handling
+### 4. File Handling
 The application generates reports using C++ file handling.
 
 | File Name | Purpose |
@@ -101,7 +94,6 @@ This project demonstrates the following C++ concepts:
 - Getter and Setter Functions
 - Array of Objects
 - Dynamic Memory Allocation (`new` and `delete[]`)
-- Deep Copy
 - Copy Assignment Operator Overloading
 - Constant Member Functions
 - Static Data Members
@@ -134,7 +126,7 @@ The system contains 6 predefined hostel rooms.
 ```text
 Hostel-Management-System/
 │
-├── main.cpp
+├── OopProject.cpp
 │
 ├── allotment.txt
 │
@@ -198,9 +190,8 @@ hostel.exe
 2. Allot Room to Student
 3. Vacate Room
 4. Transfer Student Between Rooms
-5. Demonstrate Deep Copy (Transfer Plan)
-6. Generate Monthly Mess Bills
-7. Save Current Allotment to allotment.txt
+5. Generate Monthly Mess Bills
+6. Save Current Allotment to allotment.txt
 0. Exit
 
 Enter your choice:
@@ -224,8 +215,6 @@ TOTAL BILL   : Rs. 3950.00
 ---
 
 ## 🔒 Memory Management
-
-One of the important aspects of this project is the implementation of **Deep Copy**.
 
 The `Room` class uses a dynamically allocated array to store student names.
 
@@ -261,7 +250,6 @@ Through this project, we learned how to:
 - Design real-world applications using C++.
 - Apply OOP principles in practical programming.
 - Manage dynamic memory allocation.
-- Understand deep copy and shallow copy.
 - Implement constructors, destructors, and operator overloading.
 - Work with file handling in C++.
 - Build menu-driven applications.
