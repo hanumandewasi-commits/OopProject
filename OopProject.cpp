@@ -594,13 +594,13 @@ int main() {
     int choice;
 
     do {
-        cout << "\n===== HOSTEL ROOM ALLOTMENT & MESS BILLING =====" << endl;
+        cout << "\n====== HOSTEL ROOM ALLOTMENT & MESS BILLING ======" << endl;
         cout << "1. Display All Rooms" << endl;
         cout << "2. Allot Room to Student" << endl;
         cout << "3. Vacate Room" << endl;
-        cout << "4. Transfer Student Between Rooms" << endl;
-        cout << "5. Generate Monthly Mess Bills" << endl;
-        cout << "6. Save Current Allotment to allotment.txt" << endl;
+        cout << "4. Transfer Student Between Rooms " << endl;
+        cout << "5. Generate Monthly Mess Bills  " << endl;
+        cout << "6. Save Current Allotment to allotment.txt " << endl;
         cout << "0. Exit" << endl;
 
         cout << "Enter your choice: ";
@@ -644,7 +644,7 @@ int main() {
                 break;
 
             default:
-                cout << "Invalid choice. Please try again." << endl;
+            cout << "Invalid choice. Please try again ! " << endl;
         }
 
     } while (choice != 0);
